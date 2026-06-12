@@ -1,0 +1,4 @@
+section
+loadfile Build/AT32F405.hex 0x08000000 noreset
+reset
+exit
